@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #1a120b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #1a120b;
+  color: #f5ebe0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Sıcak doku / gradient overlay yardımcıları */
+.bg-warm-grain {
+  background-image:
+    radial-gradient(1200px 600px at 50% -10%, rgba(242, 169, 0, 0.08), transparent 60%),
+    radial-gradient(900px 500px at 100% 100%, rgba(226, 87, 28, 0.07), transparent 60%);
+}
+
+.dotted-leader {
+  border-bottom: 1px dotted rgba(201, 184, 168, 0.4);
+}
+
+@keyframes wa-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+  70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+.wa-pulse {
+  animation: wa-pulse 2s infinite;
+}
